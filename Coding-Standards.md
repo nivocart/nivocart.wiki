@@ -14,6 +14,7 @@
 
 <a name="file-types"/>
 ### File types & encoding
+
 All PHP files with the exception of view/template files have the extension .php
 
 All view/template files have the extension .tpl
@@ -21,6 +22,7 @@ All view/template files have the extension .tpl
 ***
 <a name="php-tags"/>
 ### PHP Tags
+
 Short PHP opening tags and ASP tags are NOT supported. The characters should be **lowercase**.
 ```
 <?php
@@ -34,6 +36,7 @@ All PHP files must NOT include a closing tag, but an empty line instead.
 ***
 <a name="indentation"/>
 ### Indentation
+
 **PHP** files MUST be indented using the TAB character. 4 space tabs are NOT supported.
 
 **HTML** in template files (.tpl) MUST be indented using 2 spaces, NOT 4 spaces or TABS.
@@ -43,6 +46,7 @@ All PHP files must NOT include a closing tag, but an empty line instead.
 ***
 <a name="spacing"/>
 ### Spacing
+
 IF, WHILE, FOR etc should have a space **before** and **after** the brackets.
 
 ###### Correct:
@@ -90,6 +94,7 @@ $var=1;
 ***
 <a name="whitespace"/>
 ### Whitespace
+
 After any code, but **before** a new line - there should be NO white space. The same is true for an empty line.
 
 After the closing PHP tag it is extremely important to remove ANY white space.
@@ -130,11 +135,13 @@ else
 ***
 <a name="file-naming"/>
 ### File naming
+
 All files should be in **lower case** and words separated by an **underscore**.
 
 ***
 <a name="class-method-naming"/>
 ### Class & method naming
+
 Class names and method names should be **camel case**.
 
 ###### Correct:
@@ -164,11 +171,13 @@ function addExample()
 ***
 <a name="helper-naming"/>
 ### PHP Function (helpers) naming
+
 Helper function names should be **lower case** and an **underscore** used to separate words.
 
 ***
 <a name="php-variable-naming"/>
 ### PHP variable naming
+
 PHP variables should be **lower case** and an **underscore** used to separate words.
 
 ###### Correct:
@@ -185,6 +194,7 @@ $newVar = 12345;
 ***
 <a name="user-constants"/>
 ### User defined constants
+
 User defined constants are set as **upper case**.
 
 ###### Correct:
@@ -198,6 +208,7 @@ define('my_var', 'My constant string value');
 ***
 <a name="php-constants"/>
 ### PHP constants
+
 These types of constant (true,false,null) are set as **lower case**.
 
 ###### Correct:
@@ -211,6 +222,7 @@ $my_var = TRUE;
 ***
 <a name="html-css"/>
 ### HTML / CSS rules
+
 Class names and id's should be **hyphenated** and NOT use an underscore.
 
 ###### Correct:
