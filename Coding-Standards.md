@@ -12,6 +12,7 @@
 * [PHP constants](#php-constants)
 * [HTML / CSS rules](#html-css)
 
+
 <a name="file-types"/>
 ### File types & encoding
 
