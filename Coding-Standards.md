@@ -98,7 +98,7 @@ $var=1;
 
 After any code, but **before** a new line - there should be NO white space. The same is true for an empty line.
 
-After the closing PHP tag it is extremely important to remove ANY white space.
+At the end of every PHP files there must be one empty new line, but no white space.
 
 ***
 <a name="new-lines"/>
